@@ -1,8 +1,8 @@
 {
   "schema": "emmert-cash-bids/2",
-  "generated": "2026-12-04T08:50:30.725Z",
-  "observed": "2026-12-04T08:50:15.422Z",
-  "pricedAt": "2026-12-04T08:50:15.422Z",
+  "generated": "2026-12-04T09:00:38.793Z",
+  "observed": "2026-12-04T09:00:23.179Z",
+  "pricedAt": "2026-12-04T09:00:23.179Z",
   "status": "ok",
   "terms": {
     "licence": "CC0-1.0",
@@ -15,7 +15,7 @@
       "commodity": "Corn",
       "delivery": "December",
       "basis": -0.7,
-      "cashPrice": 3.93
+      "cashPrice": 3.92
     }
   ]
 }
