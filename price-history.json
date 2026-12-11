@@ -1,6 +1,6 @@
 {
  "schema": "emmert-price-history/1",
- "updated": "2026-12-11T12:20:31.566Z",
+ "updated": "2026-12-11T12:30:37.088Z",
  "days": {
   "2026-10-19": {
    "Corn|October": 4.05,
@@ -433,10 +433,10 @@
    "Corn|July": 4.13
   },
   "2026-12-11": {
-   "Corn|December": 3.79,
-   "Corn|January": 3.89,
-   "Corn|February": 3.91,
-   "Corn|March": 3.99,
+   "Corn|December": 3.78,
+   "Corn|January": 3.88,
+   "Corn|February": 3.9,
+   "Corn|March": 3.98,
    "Corn|April": 4.04,
    "Corn|May": 4.06,
    "Corn|June": 4.14,
